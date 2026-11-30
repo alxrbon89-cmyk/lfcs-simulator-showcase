@@ -4,6 +4,9 @@ Prüfungstraining für die **LFCS** (Linux Foundation Certified System Administr
 Jede Aufgabe wird im Browser-Terminal auf einer echten Ubuntu- oder CentOS-VM gelöst und danach automatisch am System
 geprüft: nicht ob der Befehl stimmt, sondern ob das Ergebnis da ist.
 
+**Stand:** voll funktionsfähig und seit Herbst 2026 im täglichen Einsatz für die Prüfungsvorbereitung, kein Prototyp
+und kein halbfertiger Entwurf. Alle Aufgaben, Prüfpunkte und Störungen laufen auf echten VMs.
+
 > Dieses Repository stellt das Projekt vor. **Der Quellcode ist nicht öffentlich**, Einsicht auf Anfrage.
 
 *English version below.*
@@ -101,6 +104,9 @@ Texte und Bilder: © 2026 alxrbon89-cmyk, alle Rechte vorbehalten.
 Exam training for the **LFCS** (Linux Foundation Certified System Administrator) on **real virtual machines**. Every
 task is solved in a browser terminal on a real Ubuntu or CentOS VM and then checked automatically on the system: not
 whether the command was right, but whether the result is there.
+
+**Status:** fully functional and in daily use for exam preparation since autumn 2026 — not a prototype or a work in
+progress. All tasks, checks and faults run on real VMs.
 
 > This repository presents the project. **The source code is not public**; access on request.
 
