@@ -22,7 +22,7 @@ und kein halbfertiger Entwurf. Alle Aufgaben, Prüfpunkte und Störungen laufen 
   automatische Abgabe, bestanden ab 67 %.
 - **Übungsprüfung:** 20 gemischte Aufgaben, mit Auswertung „Mit Prüfungszeit (2 Std.)“.
 - **Störungssuche:** echte Fehler werden auf der VM eingebaut und müssen gefunden und behoben werden, in drei Stufen.
-- **Tagesplan:** Wiederholung mit wachsendem Abstand, höchstens 20 Aufgaben am Tag, Phasen bis zum Prüfungsdatum.
+- **Tagesplan:** Wiederholung mit wachsendem Abstand, höchstens 12 Aufgaben am Tag, Phasen bis zum Prüfungsdatum.
 - **Neustart-Check:** prüft, ob eine Lösung dauerhaft eingerichtet ist und einen Neustart übersteht.
 - **Übungssitzung:** Alles, was beim Üben auf den VMs entsteht, wird beim Verlassen zurückgenommen.
 - **Lernhilfen**, einzeln abschaltbar, im Prüfungsmodus aus: Hinweise in Stufen, Werkzeug-Frage, Lösung zum Ausfüllen,
@@ -118,7 +118,7 @@ progress. All tasks, checks and faults run on real VMs.
 - **Exam mode:** 20 tasks as in the real exam, weighted by domain, 2-hour countdown, automatic submission, pass mark 67 %.
 - **Practice exam:** 20 mixed tasks with an evaluation "with exam time (2 h)".
 - **Fault finding:** real faults are injected on the VM and have to be found and fixed, in three levels.
-- **Daily plan:** spaced repetition, at most 20 tasks a day, phases up to the exam date.
+- **Daily plan:** spaced repetition, at most 12 tasks a day, phases up to the exam date.
 - **Reboot check:** verifies that a solution is configured persistently and survives a reboot.
 - **Practice session:** whatever is created on the VMs during practice is reverted when you leave.
 - **Learning aids**, each switchable, off in exam mode; **round summary** with an exam check; **bilingual**
