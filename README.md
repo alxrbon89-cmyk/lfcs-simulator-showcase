@@ -15,8 +15,8 @@ und kein halbfertiger Entwurf. Alle Aufgaben, Prüfpunkte und Störungen laufen 
 
 ## Was der Simulator kann
 
-- **186 Prüfungsaufgaben** über alle fünf LFCS-Themengebiete, dazu 48 Zusatz-Aufgaben und 5 Übungen zum Nachschlagen in
-  man-Pages. Insgesamt **807 Prüfpunkte**, jede Aufgabe mit eigenem Zurücksetzen und ausführlicher Lösung.
+- **187 Prüfungsaufgaben** über alle fünf LFCS-Themengebiete, dazu 48 Zusatz-Aufgaben und 5 Übungen zum Nachschlagen in
+  man-Pages. Insgesamt **809 Prüfpunkte**, jede Aufgabe mit eigenem Zurücksetzen und ausführlicher Lösung.
 - **Zwei Systeme:** Ubuntu 24.04 (apt, AppArmor, ufw) und CentOS Stream 9 (dnf, SELinux, firewalld).
 - **Prüfungsmodus:** 20 Aufgaben wie in der echten Prüfung, gewichtet nach Themengebiet, 2 Stunden Countdown,
   automatische Abgabe, bestanden ab 67 %.
@@ -112,7 +112,7 @@ progress. All tasks, checks and faults run on real VMs.
 
 ## Features
 
-- **186 exam tasks** across all five LFCS domains, plus 48 extra tasks and 5 man-page lookup exercises. **807 checks**
+- **187 exam tasks** across all five LFCS domains, plus 48 extra tasks and 5 man-page lookup exercises. **809 checks**
   in total; every task has its own reset and a detailed solution.
 - **Two systems:** Ubuntu 24.04 (apt, AppArmor, ufw) and CentOS Stream 9 (dnf, SELinux, firewalld).
 - **Exam mode:** 20 tasks as in the real exam, weighted by domain, 2-hour countdown, automatic submission, pass mark 67 %.
